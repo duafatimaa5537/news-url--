@@ -1,0 +1,24 @@
+# Core App
+streamlit
+python-dotenv
+
+# Langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+
+# Vector DB
+chromadb
+
+# Embeddings
+sentence-transformers
+torch --index-url https://download.pytorch.org/whl/cpu
+
+
+numpy>=1.24.0,<2.0
+
+beautifulsoup4
+lxml
